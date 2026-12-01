@@ -1,62 +1,62 @@
 {
-  "last_updated": "2026-11-01T10:57:06.368531+00:00",
-  "n_retractions_total": 64504,
-  "n_with_doi": 64504,
-  "n_with_citations": 64504,
-  "n_citations_total": 1102679,
+  "last_updated": "2026-12-01T21:31:43.748097+00:00",
+  "n_retractions_total": 65148,
+  "n_with_doi": 65148,
+  "n_with_citations": 65148,
+  "n_citations_total": 1112804,
   "partial_run": false,
   "top_reasons": [
     [
       "Investigation by Journal/Publisher",
-      31316
+      31675
     ],
     [
       "Unreliable Results and/or Conclusions",
-      21866
+      22107
     ],
     [
       "Investigation by Third Party",
-      17900
+      18015
     ],
     [
       "Concerns/Issues about Referencing/Attributions",
-      15321
+      15431
     ],
     [
       "Concerns/Issues about Data",
-      15110
-    ],
-    [
-      "Paper Mill",
-      11660
+      15189
     ],
     [
       "Compromised Peer Review",
-      11640
+      11731
     ],
     [
       "Concerns/Issues about Peer Review",
-      11528
+      11667
+    ],
+    [
+      "Paper Mill",
+      11661
     ],
     [
       "Concerns/Issues about Results and/or Conclusions",
-      9637
+      9673
     ],
     [
       "Notice - Limited or No Information",
-      9534
+      9545
     ],
     [
       "Computer-Aided Content or Computer-Generated Content",
-      9402
+      9478
     ],
     [
       "Date of Article and/or Notice Unknown",
-      6798
+      6975
     ],
     [
       "Duplication of/in Image",
-      5370
+      5449
     ],
     [
       "Breach of Policy by Author",
@@ -64,27 +64,27 @@
     ],
     [
       "Objections by Author(s)",
-      3907
+      4068
     ],
     [
       "Removed",
-      3430
+      3484
     ],
     [
       "Author Unresponsive",
-      3397
-    ],
-    [
-      "Investigation by Company/Institution",
-      3360
+      3432
     ],
     [
       "Concerns/Issues about Image",
-      3316
+      3372
+    ],
+    [
+      "Investigation by Company/Institution",
+      3369
     ],
     [
       "Rogue Editor",
-      3293
+      3317
     ]
   ],
   "top_journals": [
@@ -94,7 +94,7 @@
     ],
     [
       "PLoS One",
-      1578
+      1579
     ],
     [
       "2011 International Conference on E-Business and E-Government (ICEE)",
@@ -114,11 +114,11 @@
     ],
     [
       "Computational Intelligence and Neuroscience",
-      1029
+      1030
     ],
     [
       "BioMed Research International",
-      952
+      954
     ],
     [
       "Security and Communication Networks",
@@ -129,12 +129,12 @@
       878
     ],
     [
-      "Wireless Communications and Mobile Computing",
-      798
+      "Soft Computing",
+      827
     ],
     [
-      "Soft Computing",
-      794
+      "Wireless Communications and Mobile Computing",
+      798
     ],
     [
       "Evidence-Based Complementary and Alternative Medicine",
@@ -142,7 +142,7 @@
     ],
     [
       "Heliyon",
-      695
+      696
     ],
     [
       "E3S Web of Conferences",
@@ -154,7 +154,7 @@
     ],
     [
       "Microprocessors and Microsystems",
-      470
+      552
     ],
     [
       "Journal of Sensors",
